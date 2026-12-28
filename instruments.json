@@ -1,0 +1,707 @@
+{
+  "categories": [
+    {
+      "id": "astronomy",
+      "title": "Radio & Optical Astronomy",
+      "description": "Robotic and remotely steerable optical and radio telescopes supporting discoveries in variable stars, exoplanet transits, near-Earth asteroids, supernovae, pulsars, and galactic structure."
+    },
+    {
+      "id": "quantum",
+      "title": "Quantum Computing & Quantum Hardware (Real QPUs)",
+      "description": "Cloud-accessible physical quantum processing units (superconducting, photonic, and annealing) for quantum error mitigation, Hamiltonian simulation, and quantum algorithms."
+    },
+    {
+      "id": "plasma-nuclear-lasers",
+      "title": "Plasma Physics, Fusion, Nuclear, Particle & High-Power Lasers",
+      "description": "Physical plasma chambers, tokamaks, research reactors, accelerator beamlines, ultra-high-field magnets, and petawatt laser facilities."
+    },
+    {
+      "id": "synchrotrons-materials",
+      "title": "Synchrotrons, Neutron Sources & Materials / Chemistry",
+      "description": "National and international light sources, neutron scattering reactors/spallation sources, X-ray diffractometers, and nanoscale characterization centers offering free non-proprietary remote or mail-in access."
+    },
+    {
+      "id": "biology-microscopy",
+      "title": "Biology, Structural Biology, Microscopy & Wetware Neuroscience",
+      "description": "Remote-operated electron microscopes, national cryo-EM fleets, cloud-connected organoid electrophysiology, and living wetware platforms."
+    },
+    {
+      "id": "neuromorphic",
+      "title": "Neuromorphic Computing & Brain-Inspired Hardware",
+      "description": "Physical analog and digital spiking-neuron hardware systems accessible via cloud queues."
+    },
+    {
+      "id": "space-ionosphere",
+      "title": "Space, Orbital Testbeds & Ionospheric Science",
+      "description": "In-orbit flying software/hardware laboratories, global satellite ground-station networks, GPS-disciplined HF/VHF radio receivers, and active ionospheric research transmitters."
+    },
+    {
+      "id": "robotics",
+      "title": "Robotics & Cyber-Physical Systems",
+      "description": "Physical multi-robot swarms, programmable UAVs, and autonomous ground rover testbeds."
+    },
+    {
+      "id": "wireless-systems",
+      "title": "Wireless, RF, IoT, Networking & Bare-Metal Systems",
+      "description": "City-scale software-defined radio testbeds, dense IoT sensor arrays, hardware RF emulators, programmable wide-area networks, and power-metered bare-metal HPC clusters."
+    }
+  ],
+  "instruments": [
+    {
+      "id": "salsa-onsala",
+      "name": "SALSA (Onsala Space Observatory)",
+      "category": "astronomy",
+      "location": "Onsala, Sweden",
+      "hardware": "2.3 m parabolic radio telescopes (21 cm / 1420 MHz H I line)",
+      "access_tier": "A",
+      "interface": "Web UI (live control & booking)",
+      "programmatic": false,
+      "discoveries": "Map Milky Way spiral arms and rotation curve, detect neutral hydrogen clouds, observe solar radio emission, track GNSS satellites",
+      "url": "https://salsa.oso.chalmers.se/"
+    },
+    {
+      "id": "pictor-telescope",
+      "name": "PICTOR",
+      "category": "astronomy",
+      "location": "Athens, Greece",
+      "hardware": "1.5 m open-source parabolic radio telescope (21 cm / 1420 MHz)",
+      "access_tier": "A",
+      "interface": "Web UI (drift-scan submission)",
+      "programmatic": false,
+      "discoveries": "Free public drift-scan radio observations of neutral hydrogen and galactic continuum sources",
+      "url": "https://pictortelescope.com/"
+    },
+    {
+      "id": "microobservatory",
+      "name": "MicroObservatory (CfA / NASA)",
+      "category": "astronomy",
+      "location": "Multiple US sites",
+      "hardware": "Automated ground-based optical robotic telescope network",
+      "access_tier": "A",
+      "interface": "Web UI (queue + FITS download)",
+      "programmatic": false,
+      "discoveries": "Photometry of exoplanet transits, variable stars, comets, and deep-sky objects using raw FITS files",
+      "url": "https://mo-www.cfa.harvard.edu/MicroObservatory/"
+    },
+    {
+      "id": "burke-gaffney",
+      "name": "Burke-Gaffney Observatory",
+      "category": "astronomy",
+      "location": "Halifax, Canada",
+      "hardware": "0.61 m (24-inch) PlaneWave CDK24 robotic optical telescope",
+      "access_tier": "A",
+      "interface": "Web / Messaging bots (FITS output)",
+      "programmatic": true,
+      "discoveries": "Targeted optical photometry and astrometry of variable stars, minor planets, and transients",
+      "url": "https://www.ap.smu.ca/bgo/"
+    },
+    {
+      "id": "skynet-gbo20m",
+      "name": "Skynet & Green Bank 20 m Radio Telescope",
+      "category": "astronomy",
+      "location": "Global (incl. Chile & West Virginia, USA)",
+      "hardware": "Global robotic optical telescope network + 20 m Green Bank radio dish",
+      "access_tier": "B",
+      "interface": "Web UI & Queue API",
+      "programmatic": true,
+      "discoveries": "Supernova/GRB follow-up, asteroid tracking, radio spectroscopy, and pulsar timing (free via Skynet University or academic partnerships)",
+      "url": "https://skynet.unc.edu/"
+    },
+    {
+      "id": "gavrt",
+      "name": "GAVRT (Goldstone Apple Valley Radio Telescope)",
+      "category": "astronomy",
+      "location": "California, USA",
+      "hardware": "34 m NASA Deep Space Network radio antenna",
+      "access_tier": "B",
+      "interface": "Live remote control (trained teams)",
+      "programmatic": false,
+      "discoveries": "Quasar monitoring, planetary radio emissions, solar mapping, and spacecraft tracking for trained educator/citizen-science groups",
+      "url": "https://www.lewiscenter.org/gavrt/"
+    },
+    {
+      "id": "dwingeloo-camras",
+      "name": "Dwingeloo Radio Telescope (CAMRAS)",
+      "category": "astronomy",
+      "location": "Dwingeloo, Netherlands",
+      "hardware": "25 m historic steerable radio telescope",
+      "access_tier": "B",
+      "interface": "Scheduled remote campaigns / WebSDR",
+      "programmatic": false,
+      "discoveries": "Pulsar timing, 21 cm hydrogen-line mapping, and Earth-Moon-Earth (EME) radio experiments via open proposals",
+      "url": "https://www.camras.nl/"
+    },
+    {
+      "id": "lco-faulkes",
+      "name": "Las Cumbres Observatory (LCO) & Faulkes Telescopes",
+      "category": "astronomy",
+      "location": "Global (Hawaii, Australia, Chile, South Africa, Spain, Texas)",
+      "hardware": "24/7 global robotic network of 0.4 m, 1 m, and 2 m optical telescopes",
+      "access_tier": "B / C",
+      "interface": "Web UI & REST API",
+      "programmatic": true,
+      "discoveries": "Continuous time-domain astronomy: exoplanet follow-up, microlensing, supernovae, NEOs (free via Global Sky Partners or Open Access proposals)",
+      "url": "https://lco.global/"
+    },
+    {
+      "id": "liverpool-telescope",
+      "name": "Liverpool Telescope & The Schools' Observatory",
+      "category": "astronomy",
+      "location": "La Palma, Canary Islands, Spain",
+      "hardware": "2.0 m fully robotic optical telescope",
+      "access_tier": "B / C",
+      "interface": "Web portal & robotic queue",
+      "programmatic": true,
+      "discoveries": "Rapid-response transient follow-up (GRBs, novae, supernovae) and spectroscopy; free for schools via NSO and researchers via proposals",
+      "url": "https://telescope.livjm.ac.uk/"
+    },
+    {
+      "id": "open-university-telescopes",
+      "name": "Open University Telescopes (PIRATE & COAST)",
+      "category": "astronomy",
+      "location": "Tenerife, Spain",
+      "hardware": "Robotic optical telescopes operated by The Open University",
+      "access_tier": "B",
+      "interface": "Web UI (via OpenLearn course)",
+      "programmatic": false,
+      "discoveries": "Optical photometry and variable-star observations (free via OpenLearn enrollment)",
+      "url": "https://www.telescope.org/"
+    },
+    {
+      "id": "virtual-telescope-project",
+      "name": "The Virtual Telescope Project",
+      "category": "astronomy",
+      "location": "Manciano, Italy",
+      "hardware": "Robotic optical telescopes at Bellatrix Observatory",
+      "access_tier": "B",
+      "interface": "Web UI / Real-time sessions",
+      "programmatic": false,
+      "discoveries": "Real-time tracking of near-Earth asteroids, comets, and bright astronomical transients",
+      "url": "https://www.virtualtelescope.eu/"
+    },
+    {
+      "id": "flagship-observatories",
+      "name": "Flagship Open-Proposal Observatories (JWST, HST, Chandra, TESS, VLA, ALMA)",
+      "category": "astronomy",
+      "location": "Space & Global Ground Sites",
+      "hardware": "Premier space and ground observatories across radio, IR, optical, and X-ray bands",
+      "access_tier": "C",
+      "interface": "Queue / Service-mode observing",
+      "programmatic": true,
+      "discoveries": "Frontier astrophysics across all wavelengths; 100% free worldwide via dual-anonymous peer-reviewed proposals (open to independent researchers)",
+      "url": "https://www.stsci.edu/"
+    },
+    {
+      "id": "ibm-quantum",
+      "name": "IBM Quantum Platform (Open Plan)",
+      "category": "quantum",
+      "location": "USA / Europe (Cloud)",
+      "hardware": "Superconducting transmon QPUs (e.g., 100+ qubit IBM Heron processors)",
+      "access_tier": "A",
+      "interface": "Python (Qiskit Runtime) & REST API",
+      "programmatic": true,
+      "discoveries": "Up to 10 min of real QPU runtime every 28 days for quantum error mitigation, condensed-matter simulation, and novel circuits",
+      "url": "https://quantum.ibm.com/"
+    },
+    {
+      "id": "quantum-inspire",
+      "name": "Quantum Inspire (QuTech / TU Delft)",
+      "category": "quantum",
+      "location": "Delft, Netherlands",
+      "hardware": "Superconducting transmon QPUs (e.g., Tuna-5, Tuna-9, Tuna-17)",
+      "access_tier": "A",
+      "interface": "cQASM, Qiskit, PennyLane & Web UI",
+      "programmatic": true,
+      "discoveries": "Free cloud execution on European academic quantum hardware for benchmarking, tomography, and algorithm testing",
+      "url": "https://www.quantum-inspire.com/"
+    },
+    {
+      "id": "dwave-leap",
+      "name": "D-Wave Leap",
+      "category": "quantum",
+      "location": "Canada / USA (Cloud)",
+      "hardware": "Quantum annealing processors (Advantage systems, 5,000+ qubits)",
+      "access_tier": "A",
+      "interface": "Python (Ocean SDK) & REST API",
+      "programmatic": true,
+      "discoveries": "Free trial/community QPU time for Ising spin-glass physics, phase transitions, sampling, and combinatorial optimization",
+      "url": "https://cloud.dwavesys.com/"
+    },
+    {
+      "id": "quandela-cloud",
+      "name": "Quandela Cloud",
+      "category": "quantum",
+      "location": "France (Cloud)",
+      "hardware": "Integrated photonic quantum processors",
+      "access_tier": "A / B",
+      "interface": "Python (Perceval SDK) & Web Hub",
+      "programmatic": true,
+      "discoveries": "Freemium cloud access for linear-optical interference, boson sampling, and photonic quantum algorithms",
+      "url": "https://cloud.quandela.com/"
+    },
+    {
+      "id": "origin-quantum-cloud",
+      "name": "Origin Quantum Cloud",
+      "category": "quantum",
+      "location": "Hefei, China (Cloud)",
+      "hardware": "Superconducting QPUs (e.g., Origin Wukong 72-qubit series)",
+      "access_tier": "A / B",
+      "interface": "Python (QPanda SDK) & Web UI",
+      "programmatic": true,
+      "discoveries": "Free trial/educational quotas on superconducting gate-based hardware",
+      "url": "https://qcloud.originqc.com.cn/"
+    },
+    {
+      "id": "xanadu-quantum-cloud",
+      "name": "Xanadu Quantum Cloud",
+      "category": "quantum",
+      "location": "Toronto, Canada (Cloud)",
+      "hardware": "Continuous-variable photonic quantum hardware",
+      "access_tier": "B",
+      "interface": "Python (Strawberry Fields / PennyLane)",
+      "programmatic": true,
+      "discoveries": "Research/academic access for Gaussian boson sampling and continuous-variable quantum optics",
+      "url": "https://www.xanadu.ai/cloud/"
+    },
+    {
+      "id": "golem-tokamak",
+      "name": "GOLEM Tokamak (CTU Prague)",
+      "category": "plasma-nuclear-lasers",
+      "location": "Prague, Czech Republic",
+      "hardware": "Real toroidal magnetic-confinement fusion tokamak",
+      "access_tier": "A / B",
+      "interface": "Web UI & HTTP/Script control",
+      "programmatic": true,
+      "discoveries": "Configure magnetic field, gas pressure, and capacitor voltages and fire real tokamak plasma discharges; download full diagnostic waveforms",
+      "url": "http://golem.fjfi.cvut.cz/"
+    },
+    {
+      "id": "pppl-rgdx",
+      "name": "PPPL Remote Glow Discharge Experiment (RGDX)",
+      "category": "plasma-nuclear-lasers",
+      "location": "Princeton, NJ, USA",
+      "hardware": "Vacuum-tube magnetized plasma apparatus (10,000 C plasma)",
+      "access_tier": "A / B",
+      "interface": "Web UI (live controls + webcam)",
+      "programmatic": false,
+      "discoveries": "Control gas pressure, electrode voltage, and magnetic field to study Paschen breakdown, plasma confinement, and instabilities",
+      "url": "https://www.pppl.gov/"
+    },
+    {
+      "id": "iaea-irl",
+      "name": "IAEA Internet Reactor Laboratory (IRL)",
+      "category": "plasma-nuclear-lasers",
+      "location": "Global host research reactors",
+      "hardware": "Live university and national nuclear research reactors",
+      "access_tier": "B",
+      "interface": "Live telemetry + operator-mediated control",
+      "programmatic": false,
+      "discoveries": "Control-rod worth, neutron flux kinetics, and reactor physics experiments for partner university nuclear engineering programs",
+      "url": "https://www.iaea.org/"
+    },
+    {
+      "id": "cern-bl4s",
+      "name": "CERN Beamline for Schools (BL4S)",
+      "category": "plasma-nuclear-lasers",
+      "location": "Geneva, Switzerland / Hamburg, Germany",
+      "hardware": "Real proton/secondary particle accelerator beamline at CERN / DESY",
+      "access_tier": "B / C",
+      "interface": "Full experiment execution (annual competition)",
+      "programmatic": false,
+      "discoveries": "Original particle-physics detector and beamline experiments designed and run by winning high-school teams at zero cost",
+      "url": "https://beamlineforschools.cern/"
+    },
+    {
+      "id": "lasernetus",
+      "name": "LaserNetUS",
+      "category": "plasma-nuclear-lasers",
+      "location": "North America (10+ facilities)",
+      "hardware": "High-intensity, petawatt-class laser facilities (DOE FES)",
+      "access_tier": "C",
+      "interface": "Peer-reviewed user proposals",
+      "programmatic": false,
+      "discoveries": "High-energy-density physics, laser-plasma particle acceleration, and laboratory astrophysics",
+      "url": "https://www.lasernetus.org/"
+    },
+    {
+      "id": "eli-laser",
+      "name": "ELI (Extreme Light Infrastructure)",
+      "category": "plasma-nuclear-lasers",
+      "location": "Czechia, Hungary & Romania",
+      "hardware": "Multi-petawatt & attosecond laser user facilities",
+      "access_tier": "C",
+      "interface": "Peer-reviewed user calls",
+      "programmatic": false,
+      "discoveries": "Attosecond electron dynamics, nuclear photonics, and extreme-field QED",
+      "url": "https://eli-laser.eu/"
+    },
+    {
+      "id": "maglab",
+      "name": "National High Magnetic Field Laboratory (MagLab)",
+      "category": "plasma-nuclear-lasers",
+      "location": "Florida & New Mexico, USA",
+      "hardware": "World's highest-field continuous (45 T) & pulsed (100 T) magnets + ultra-high-field NMR",
+      "access_tier": "C",
+      "interface": "Peer-reviewed proposals (remote NMR/magnet ops)",
+      "programmatic": false,
+      "discoveries": "Unconventional superconductivity, quantum materials, and high-field solid-state/solution NMR",
+      "url": "https://nationalmaglab.org/"
+    },
+    {
+      "id": "unesco-unesrale",
+      "name": "UNESCO UNESRALE",
+      "category": "synchrotrons-materials",
+      "location": "France (CNRS / Univ. of Lorraine & partners)",
+      "hardware": "Remote-controlled single-crystal X-ray diffractometers (XRD)",
+      "access_tier": "B",
+      "interface": "Mail-in crystals + remote instrument control",
+      "programmatic": false,
+      "discoveries": "Solve novel crystal structures via remote XRD operation (open calls prioritizing under-resourced researchers)",
+      "url": "https://www.unesco.org/"
+    },
+    {
+      "id": "doe-synchrotrons",
+      "name": "U.S. DOE Synchrotron Light Sources (APS, ALS, NSLS-II, SSRL)",
+      "category": "synchrotrons-materials",
+      "location": "IL, CA, NY, USA",
+      "hardware": "Ultra-bright X-ray beamlines (XRD, XAS, SAXS, MX, tomography)",
+      "access_tier": "C",
+      "interface": "Mail-in + live remote beamline GUI / Bluesky",
+      "programmatic": true,
+      "discoveries": "New protein crystal structures, operando battery/catalysis chemistry, and high-pressure materials discovery",
+      "url": "https://www.aps.anl.gov/"
+    },
+    {
+      "id": "european-synchrotrons",
+      "name": "European Synchrotrons (ESRF, Diamond Light Source, SOLEIL)",
+      "category": "synchrotrons-materials",
+      "location": "France & UK",
+      "hardware": "High-energy X-ray beamlines with automated robotic sample changers",
+      "access_tier": "C",
+      "interface": "Mail-in + remote MxCuBE web/GUI control",
+      "programmatic": true,
+      "discoveries": "Macromolecular crystallography, X-ray tomography, and condensed-matter spectroscopy (100% free for open-access research)",
+      "url": "https://www.esrf.fr/"
+    },
+    {
+      "id": "neutron-sources",
+      "name": "Neutron Scattering Facilities (ORNL HFIR & SNS; ILL Grenoble)",
+      "category": "synchrotrons-materials",
+      "location": "Tennessee, USA & Grenoble, France",
+      "hardware": "High-flux reactor and spallation neutron scattering beamlines",
+      "access_tier": "C",
+      "interface": "Mail-in diffraction & remote experiment monitoring",
+      "programmatic": false,
+      "discoveries": "Quantum magnetism, hydrogen storage, battery electrolytes, polymers, and biological membrane structure",
+      "url": "https://neutrons.ornl.gov/"
+    },
+    {
+      "id": "emsl-pnnl",
+      "name": "EMSL (Environmental Molecular Sciences Lab, PNNL)",
+      "category": "synchrotrons-materials",
+      "location": "Richland, WA, USA",
+      "hardware": "High-field NMR, FT-ICR mass spectrometry, cryo-EM, multi-omics",
+      "access_tier": "C",
+      "interface": "Open user proposals (remote/mail-in workflows)",
+      "programmatic": false,
+      "discoveries": "Atmospheric chemistry, biogeochemistry, catalysis, and molecular biology",
+      "url": "https://www.emsl.pnnl.gov/"
+    },
+    {
+      "id": "doe-nsrcs",
+      "name": "DOE Nanoscale Science Research Centers (Molecular Foundry, CNMS, CNM, CFN, CINT)",
+      "category": "synchrotrons-materials",
+      "location": "5 US National Labs (LBNL, ORNL, ANL, BNL, SNL/LANL)",
+      "hardware": "Aberration-corrected TEM/STEM, nanofabrication, scanning probe & spectroscopy suites",
+      "access_tier": "C",
+      "interface": "Peer-reviewed proposals (remote characterization + staff)",
+      "programmatic": false,
+      "discoveries": "Atomic-resolution imaging of 2D materials, quantum dots, catalysts, and nanodevices",
+      "url": "https://nsrcportal.sandia.gov/"
+    },
+    {
+      "id": "bugscope",
+      "name": "Bugscope (UIUC Beckman Institute)",
+      "category": "biology-microscopy",
+      "location": "Urbana, IL, USA",
+      "hardware": "Environmental Scanning Electron Microscope (ESEM)",
+      "access_tier": "B",
+      "interface": "Mail-in specimens + live browser ESEM control",
+      "programmatic": false,
+      "discoveries": "Microscale morphology of insects, biomaterials, and environmental samples (free for K-12 and educational groups)",
+      "url": "https://bugscope.beckman.illinois.edu/"
+    },
+    {
+      "id": "finalspark-neuroplatform",
+      "name": "FinalSpark Neuroplatform",
+      "category": "biology-microscopy",
+      "location": "Vevey, Switzerland",
+      "hardware": "Living human brain organoids on multi-electrode arrays (MEAs)",
+      "access_tier": "B",
+      "interface": "24/7 Python API & Web interface",
+      "programmatic": true,
+      "discoveries": "Closed-loop electrical stimulation and recording on live neural organoids for wetware computing and plasticity research (free academic grants)",
+      "url": "https://finalspark.com/"
+    },
+    {
+      "id": "wetai-braingeneers",
+      "name": "WetAI / Braingeneers (UCSC & UCSF)",
+      "category": "biology-microscopy",
+      "location": "Santa Cruz, CA, USA",
+      "hardware": "IoT-connected cerebral organoid electrophysiology (Piphys), microfluidics (Autoculture), and microscopy (Picroscope)",
+      "access_tier": "B",
+      "interface": "Cloud IoT / Python notebooks",
+      "programmatic": true,
+      "discoveries": "Remote organoid neural recording, automated culture perturbations, and collaborative neurobiology experiments",
+      "url": "https://braingeneers.gi.ucsc.edu/"
+    },
+    {
+      "id": "nih-cryoem-centers",
+      "name": "NIH National Cryo-EM Centers (NCCAT, PNCC, S2C2)",
+      "category": "biology-microscopy",
+      "location": "NYC, Portland OR, Stanford/SLAC CA, USA",
+      "hardware": "Fleet of 300 kV Titan Krios cryo-electron microscopes with direct electron detectors",
+      "access_tier": "C",
+      "interface": "Ship-and-shoot grids + live remote data collection",
+      "programmatic": false,
+      "discoveries": "Atomic-resolution 3D structures of proteins, viruses, and macromolecular complexes via single-particle cryo-EM and cryo-ET",
+      "url": "https://www.cryoemcenters.org/"
+    },
+    {
+      "id": "ncef-nci",
+      "name": "National Cryo-Electron Microscopy Facility (NCEF / NCI)",
+      "category": "biology-microscopy",
+      "location": "Frederick, MD, USA",
+      "hardware": "Titan Krios cryo-EM microscopes",
+      "access_tier": "C",
+      "interface": "Mail-in grids + remote monitoring",
+      "programmatic": false,
+      "discoveries": "High-resolution structural biology supporting cancer research (free for qualifying academic/non-profit users)",
+      "url": "https://frederick.cancer.gov/"
+    },
+    {
+      "id": "ebrains-brainscales",
+      "name": "EBRAINS — BrainScaleS-2",
+      "category": "neuromorphic",
+      "location": "Heidelberg, Germany",
+      "hardware": "Analog/mixed-signal neuromorphic silicon wafers running 1,000-10,000x biological real time",
+      "access_tier": "A / B",
+      "interface": "Python (PyNN / PyTorch) & Jupyter",
+      "programmatic": true,
+      "discoveries": "Accelerated synaptic plasticity, dendritic computation, and ultra-low-energy analog neural networks",
+      "url": "https://www.ebrains.eu/"
+    },
+    {
+      "id": "ebrains-spinnaker",
+      "name": "EBRAINS — SpiNNaker",
+      "category": "neuromorphic",
+      "location": "Manchester, UK",
+      "hardware": "Massively parallel custom ARM-based spiking neural network machine",
+      "access_tier": "A / B",
+      "interface": "Python (PyNN / sPyNNaker) & Job Manager",
+      "programmatic": true,
+      "discoveries": "Real-time large-scale spiking neural networks and computational neuroscience simulations on physical hardware",
+      "url": "https://www.ebrains.eu/"
+    },
+    {
+      "id": "satnogs",
+      "name": "SatNOGS Global Network",
+      "category": "space-ionosphere",
+      "location": "Global (hundreds of stations)",
+      "hardware": "Crowd-sourced automated VHF/UHF/L-band satellite ground-station antennas",
+      "access_tier": "A",
+      "interface": "Web UI & REST API",
+      "programmatic": true,
+      "discoveries": "Schedule live RF observations of LEO/MEO satellites over any ground station worldwide; download raw waterfall/audio/telemetry",
+      "url": "https://network.satnogs.org/"
+    },
+    {
+      "id": "kiwisdr-websdr",
+      "name": "KiwiSDR & WebSDR Global Networks",
+      "category": "space-ionosphere",
+      "location": "Global (hundreds of nodes)",
+      "hardware": "GPS-disciplined, browser-tunable HF/VHF software-defined radio receivers (10 kHz-30 MHz)",
+      "access_tier": "A",
+      "interface": "Web UI & Python client (kiwiclient)",
+      "programmatic": true,
+      "discoveries": "Used in HamSCI research to measure solar-flare SIDs, eclipse ionospheric drops, atmospheric gravity waves (Doppler), and TDoA geolocation",
+      "url": "http://rx.kiwisdr.com/"
+    },
+    {
+      "id": "esa-ops-sat",
+      "name": "ESA OPS-SAT Space Lab",
+      "category": "space-ionosphere",
+      "location": "Low Earth Orbit (ESA)",
+      "hardware": "Open-access flying laboratory nanosatellites with reconfigurable flight computer, SDR, and optical payload",
+      "access_tier": "B",
+      "interface": "In-orbit software/experiment upload",
+      "programmatic": true,
+      "discoveries": "Execute novel onboard AI, SDR, optical communications, and autonomous mission-control experiments directly in orbit",
+      "url": "https://www.esa.int/"
+    },
+    {
+      "id": "astro-pi",
+      "name": "European Astro Pi Challenge",
+      "category": "space-ionosphere",
+      "location": "International Space Station (LEO)",
+      "hardware": "Two space-hardened Raspberry Pi units with cameras and environmental sensors aboard the ISS",
+      "access_tier": "B",
+      "interface": "Python code submission (youth up to age 19)",
+      "programmatic": true,
+      "discoveries": "Measure ISS orbital speed, Earth albedo/NDVI imagery, and spacecraft micro-environment from ~400 km altitude",
+      "url": "https://astro-pi.org/"
+    },
+    {
+      "id": "haarp",
+      "name": "HAARP (Univ. of Alaska Fairbanks)",
+      "category": "space-ionosphere",
+      "location": "Gakona, Alaska, USA",
+      "hardware": "High-power HF phased-array ionospheric transmitter + magnetometers, riometers, and radars",
+      "access_tier": "C",
+      "interface": "Open research campaign proposals",
+      "programmatic": false,
+      "discoveries": "Active ionospheric plasma physics, artificial airglow, ELF/VLF wave generation, and space-weather propagation",
+      "url": "https://haarp.gi.alaska.edu/"
+    },
+    {
+      "id": "robotarium",
+      "name": "The Robotarium (Georgia Tech)",
+      "category": "robotics",
+      "location": "Atlanta, GA, USA",
+      "hardware": "Physical multi-robot / swarm robotics testbed with overhead motion capture and barrier-certificate safety",
+      "access_tier": "A",
+      "interface": "Python / MATLAB submission via Web UI",
+      "programmatic": true,
+      "discoveries": "Validate decentralized swarm control, multi-agent coordination, and resilient robotics algorithms on real robots with trajectory data & video",
+      "url": "https://www.robotarium.gatech.edu/"
+    },
+    {
+      "id": "aerpaw",
+      "name": "AERPAW (NC State / NSF PAWR)",
+      "category": "robotics",
+      "location": "North Carolina, USA",
+      "hardware": "Programmable UAVs (drones), autonomous ground rovers, and fixed 5G/SDR towers",
+      "access_tier": "B",
+      "interface": "Remote batch script submission (Python/SDR)",
+      "programmatic": true,
+      "discoveries": "Flying 5G base stations, aerial wireless propagation, UAV swarm networking, and spectrum sharing on live drones",
+      "url": "https://aerpaw.org/"
+    },
+    {
+      "id": "fit-iot-lab",
+      "name": "FIT IoT-LAB",
+      "category": "wireless-systems",
+      "location": "Multiple sites across France",
+      "hardware": "1,500+ physical low-power IoT/wireless nodes (ARM Cortex-M, LoRa, BLE, 802.15.4) with live power & RF monitoring",
+      "access_tier": "A",
+      "interface": "Web UI, CLI, REST API & Jupyter",
+      "programmatic": true,
+      "discoveries": "Flash custom firmware to real sensor fleets and measure physical energy consumption, mesh routing, and RF interference",
+      "url": "https://www.iot-lab.info/"
+    },
+    {
+      "id": "powder",
+      "name": "POWDER (Univ. of Utah / NSF PAWR)",
+      "category": "wireless-systems",
+      "location": "Salt Lake City, UT, USA",
+      "hardware": "City-scale SDRs, 5G/6G, Open RAN, massive MIMO, and mobile shuttle-mounted radios",
+      "access_tier": "B",
+      "interface": "Web portal, Python profiles & SSH",
+      "programmatic": true,
+      "discoveries": "Dynamic spectrum sharing, Open RAN control, massive MIMO, and vehicular wireless propagation",
+      "url": "https://powderwireless.net/"
+    },
+    {
+      "id": "cosmos",
+      "name": "COSMOS (Columbia / CCNY / NSF PAWR)",
+      "category": "wireless-systems",
+      "location": "West Harlem, NYC, USA",
+      "hardware": "Dense urban millimeter-wave (mmWave), optical-wireless, and edge-cloud testbed",
+      "access_tier": "B",
+      "interface": "Web portal & SSH",
+      "programmatic": true,
+      "discoveries": "Ultra-low-latency urban mmWave, optical switching, and smart-city edge-cloud convergence",
+      "url": "https://www.cosmos-lab.org/"
+    },
+    {
+      "id": "colosseum",
+      "name": "Colosseum (Northeastern University)",
+      "category": "wireless-systems",
+      "location": "Boston, MA, USA",
+      "hardware": "World's largest hardware RF channel emulator (256 USRP SDRs + massive FPGA fabric)",
+      "access_tier": "B",
+      "interface": "Remote container & SSH execution",
+      "programmatic": true,
+      "discoveries": "Reproducible hardware-in-the-loop AI/ML spectrum sharing and O-RAN experiments across complex RF environments",
+      "url": "https://colosseum-net.org/"
+    },
+    {
+      "id": "fabric",
+      "name": "FABRIC (NSF)",
+      "category": "wireless-systems",
+      "location": "US & International sites",
+      "hardware": "Programmable 100 Gbps+ wide-area optical network with SmartNICs, FPGAs, GPUs, and P4 switches",
+      "access_tier": "B",
+      "interface": "Python (FABlib), Jupyter & SSH",
+      "programmatic": true,
+      "discoveries": "Next-generation internet architecture, P4 programmable networking, distributed ML, and wide-area cybersecurity",
+      "url": "https://fabric-testbed.net/"
+    },
+    {
+      "id": "chameleon-cloudlab",
+      "name": "Chameleon Cloud & CloudLab (NSF)",
+      "category": "wireless-systems",
+      "location": "Multiple US universities & TACC",
+      "hardware": "Large-scale bare-metal reconfigurable compute, GPU, FPGA, storage, and SDN clusters",
+      "access_tier": "B",
+      "interface": "OpenStack / Emulab profiles, Python & SSH",
+      "programmatic": true,
+      "discoveries": "Full root bare-metal experimentation for OS design, computer architecture, distributed systems, and security",
+      "url": "https://www.chameleoncloud.org/"
+    },
+    {
+      "id": "grid5000",
+      "name": "Grid'5000 (Inria)",
+      "category": "wireless-systems",
+      "location": "France & Luxembourg",
+      "hardware": "Multi-site bare-metal HPC/distributed-systems testbed with per-node hardware wattmeters",
+      "access_tier": "B",
+      "interface": "CLI, REST API, Python (EnOSlib) & SSH",
+      "programmatic": true,
+      "discoveries": "Reproducible HPC, custom Linux kernel experiments, and hardware-measured energy-efficiency ('green computing') research",
+      "url": "https://www.grid5000.fr/"
+    }
+  ],
+  "meta_directories": [
+    {
+      "name": "U.S. DOE Office of Science User Facilities",
+      "url": "https://science.osti.gov/User-Facilities",
+      "description": "Central index of 28 national light sources, neutron sources, nanoscale centers, accelerators, and environmental facilities (free for non-proprietary peer-reviewed research)."
+    },
+    {
+      "name": "NSF PAWR (Platforms for Advanced Wireless Research)",
+      "url": "https://advancedwireless.org/",
+      "description": "Hub for POWDER, COSMOS, AERPAW, and ARA (rural broadband/agriculture wireless testbed)."
+    },
+    {
+      "name": "NIH Common Fund Cryo-EM Centers",
+      "url": "https://www.cryoemcenters.org/",
+      "description": "Unified portal for NCCAT, PNCC, S2C2, and national cryo-ET centers."
+    },
+    {
+      "name": "HamSCI (Ham Radio Science Citizen Investigation)",
+      "url": "https://hamsci.org/",
+      "description": "Coordinates peer-reviewed ionospheric and space-weather experiments using global remote SDR networks."
+    },
+    {
+      "name": "Awesome Open Science (GitHub)",
+      "url": "https://github.com/awelist/awesome-open-science",
+      "description": "Broad open-science tools, platforms, and reproducible research ecosystem."
+    },
+    {
+      "name": "GitHub instrument-control Topic",
+      "url": "https://github.com/topics/instrument-control",
+      "description": "Open-source software frameworks (PyMeasure, Hololinked, INDI, lab-instrument-mcps) for remotely automating lab equipment."
+    }
+  ]
+}
