@@ -220,11 +220,11 @@
       "name": "D-Wave Leap",
       "category": "quantum",
       "location": "Canada / USA (Cloud)",
-      "hardware": "Quantum annealing processors (Advantage systems, 5,000+ qubits)",
-      "access_tier": "A",
+      "hardware": "Quantum annealing processors (Advantage / Advantage2 systems, 5,000+ qubits)",
+      "access_tier": "B",
       "interface": "Python (Ocean SDK) & REST API",
       "programmatic": true,
-      "discoveries": "Free trial/community QPU time for Ising spin-glass physics, phase transitions, sampling, and combinatorial optimization",
+      "discoveries": "Free 3-month trial QPU access via Quantum LaunchPad application (~2-week review; no instant free API token) for Ising spin-glass physics, phase transitions, and sampling",
       "url": "https://cloud.dwavesys.com/"
     },
     {
@@ -481,7 +481,7 @@
     },
     {
       "id": "ebrains-brainscales",
-      "name": "EBRAINS — BrainScaleS-2",
+      "name": "EBRAINS \u2014 BrainScaleS-2",
       "category": "neuromorphic",
       "location": "Heidelberg, Germany",
       "hardware": "Analog/mixed-signal neuromorphic silicon wafers running 1,000-10,000x biological real time",
@@ -493,7 +493,7 @@
     },
     {
       "id": "ebrains-spinnaker",
-      "name": "EBRAINS — SpiNNaker",
+      "name": "EBRAINS \u2014 SpiNNaker",
       "category": "neuromorphic",
       "location": "Manchester, UK",
       "hardware": "Massively parallel custom ARM-based spiking neural network machine",
@@ -529,14 +529,14 @@
     },
     {
       "id": "esa-ops-sat",
-      "name": "ESA OPS-SAT Space Lab",
+      "name": "ESA OPS-SAT Space Lab (OPS-SAT VOLT)",
       "category": "space-ionosphere",
       "location": "Low Earth Orbit (ESA)",
-      "hardware": "Open-access flying laboratory nanosatellites with reconfigurable flight computer, SDR, and optical payload",
+      "hardware": "Open-access flying laboratory nanosatellite program (OPS-SAT-1 re-entered May 2024; successor OPS-SAT VOLT targeting 2027 with reconfigurable flight computer, SDR, and optical payload)",
       "access_tier": "B",
       "interface": "In-orbit software/experiment upload",
       "programmatic": true,
-      "discoveries": "Execute novel onboard AI, SDR, optical communications, and autonomous mission-control experiments directly in orbit",
+      "discoveries": "Execute novel onboard AI, SDR, optical communications, and autonomous mission-control experiments directly in orbit (open-access archive from OPS-SAT-1; upcoming flight opportunities on OPS-SAT VOLT)",
       "url": "https://www.esa.int/"
     },
     {

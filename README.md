@@ -2,7 +2,7 @@
 
 > A curated, cross-disciplinary catalog of **real, physical scientific instruments and hardware testbeds** that anyone—or any researcher—can operate, program, or schedule remotely over the internet **for free** to run authentic experiments and make genuinely new scientific discoveries.
 
-**52 instruments & facilities** across **9 disciplines** · **17** with direct/self-serve access (Tier A) · **31** with programmatic/API/code interfaces
+**52 instruments & facilities** across **9 disciplines** · **16** with direct/self-serve access (Tier A) · **31** with programmatic/API/code interfaces
 
 *(Auto-generated from [`instruments.json`](instruments.json) — see [`CONTRIBUTING.md`](CONTRIBUTING.md) to add an instrument!)*
 
@@ -62,7 +62,7 @@ Cloud-accessible physical quantum processing units (superconducting, photonic, a
 | :--- | :--- | :---: | :--- | :--- |
 | [**IBM Quantum Platform (Open Plan)**](https://quantum.ibm.com/) | Superconducting transmon QPUs (e.g., 100+ qubit IBM Heron processors) | **A** | Python (Qiskit Runtime) & REST API `API` | Up to 10 min of real QPU runtime every 28 days for quantum error mitigation, condensed-matter simulation, and novel circuits |
 | [**Quantum Inspire (QuTech / TU Delft)**](https://www.quantum-inspire.com/) | Superconducting transmon QPUs (e.g., Tuna-5, Tuna-9, Tuna-17) | **A** | cQASM, Qiskit, PennyLane & Web UI `API` | Free cloud execution on European academic quantum hardware for benchmarking, tomography, and algorithm testing |
-| [**D-Wave Leap**](https://cloud.dwavesys.com/) | Quantum annealing processors (Advantage systems, 5,000+ qubits) | **A** | Python (Ocean SDK) & REST API `API` | Free trial/community QPU time for Ising spin-glass physics, phase transitions, sampling, and combinatorial optimization |
+| [**D-Wave Leap**](https://cloud.dwavesys.com/) | Quantum annealing processors (Advantage / Advantage2 systems, 5,000+ qubits) | **B** | Python (Ocean SDK) & REST API `API` | Free 3-month trial QPU access via Quantum LaunchPad application (~2-week review; no instant free API token) for Ising spin-glass physics, phase transitions, and sampling |
 | [**Quandela Cloud**](https://cloud.quandela.com/) | Integrated photonic quantum processors | **A / B** | Python (Perceval SDK) & Web Hub `API` | Freemium cloud access for linear-optical interference, boson sampling, and photonic quantum algorithms |
 | [**Origin Quantum Cloud**](https://qcloud.originqc.com.cn/) | Superconducting QPUs (e.g., Origin Wukong 72-qubit series) | **A / B** | Python (QPanda SDK) & Web UI `API` | Free trial/educational quotas on superconducting gate-based hardware |
 | [**Xanadu Quantum Cloud**](https://www.xanadu.ai/cloud/) | Continuous-variable photonic quantum hardware | **B** | Python (Strawberry Fields / PennyLane) `API` | Research/academic access for Gaussian boson sampling and continuous-variable quantum optics |
@@ -123,7 +123,7 @@ In-orbit flying software/hardware laboratories, global satellite ground-station 
 | :--- | :--- | :---: | :--- | :--- |
 | [**SatNOGS Global Network**](https://network.satnogs.org/) | Crowd-sourced automated VHF/UHF/L-band satellite ground-station antennas | **A** | Web UI & REST API `API` | Schedule live RF observations of LEO/MEO satellites over any ground station worldwide; download raw waterfall/audio/telemetry |
 | [**KiwiSDR & WebSDR Global Networks**](http://rx.kiwisdr.com/) | GPS-disciplined, browser-tunable HF/VHF software-defined radio receivers (10 kHz-30 MHz) | **A** | Web UI & Python client (kiwiclient) `API` | Used in HamSCI research to measure solar-flare SIDs, eclipse ionospheric drops, atmospheric gravity waves (Doppler), and TDoA geolocation |
-| [**ESA OPS-SAT Space Lab**](https://www.esa.int/) | Open-access flying laboratory nanosatellites with reconfigurable flight computer, SDR, and optical payload | **B** | In-orbit software/experiment upload `API` | Execute novel onboard AI, SDR, optical communications, and autonomous mission-control experiments directly in orbit |
+| [**ESA OPS-SAT Space Lab (OPS-SAT VOLT)**](https://www.esa.int/) | Open-access flying laboratory nanosatellite program (OPS-SAT-1 re-entered May 2024; successor OPS-SAT VOLT targeting 2027 with reconfigurable flight computer, SDR, and optical payload) | **B** | In-orbit software/experiment upload `API` | Execute novel onboard AI, SDR, optical communications, and autonomous mission-control experiments directly in orbit (open-access archive from OPS-SAT-1; upcoming flight opportunities on OPS-SAT VOLT) |
 | [**European Astro Pi Challenge**](https://astro-pi.org/) | Two space-hardened Raspberry Pi units with cameras and environmental sensors aboard the ISS | **B** | Python code submission (youth up to age 19) `API` | Measure ISS orbital speed, Earth albedo/NDVI imagery, and spacecraft micro-environment from ~400 km altitude |
 | [**HAARP (Univ. of Alaska Fairbanks)**](https://haarp.gi.alaska.edu/) | High-power HF phased-array ionospheric transmitter + magnetometers, riometers, and radars | **C** | Open research campaign proposals | Active ionospheric plasma physics, artificial airglow, ELF/VLF wave generation, and space-weather propagation |
 
