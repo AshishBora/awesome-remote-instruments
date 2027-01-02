@@ -235,7 +235,7 @@
       "interface": "Python (Ocean SDK) & REST API",
       "programmatic": true,
       "discoveries": "Free 3-month trial QPU access via Quantum LaunchPad application (~2-week review; no instant free API token) for Ising spin-glass physics, phase transitions, and sampling",
-      "url": "https://cloud.dwavesys.com/"
+      "url": "https://cloud.dwavesys.com/leap/"
     },
     {
       "id": "quandela-cloud",
@@ -643,7 +643,7 @@
       "interface": "Remote container & SSH execution",
       "programmatic": true,
       "discoveries": "Reproducible hardware-in-the-loop AI/ML spectrum sharing and O-RAN experiments across complex RF environments",
-      "url": "https://colosseum-net.org/"
+      "url": "https://colosseum.sites.northeastern.edu/"
     },
     {
       "id": "fabric",
@@ -739,7 +739,7 @@
       "interface": "Python (Pulser SDK) & Cloud Portal",
       "programmatic": true,
       "discoveries": "Neutral-atom Rydberg Hamiltonian simulation, graph optimization (MIS), and quantum many-body dynamics via free academic tier and EU HPC allocations",
-      "url": "https://pasqal.cloud/"
+      "url": "https://portal.pasqal.cloud/"
     },
     {
       "id": "eurohpc-quantum",
@@ -1363,7 +1363,7 @@
       "interface": "PSI Digital Users Office (DUO) portal (biannual calls; remote/mail-in options on select beamlines)",
       "programmatic": false,
       "discoveries": "Quantum magnetism and superconductivity via muon spin rotation (µSR), ultrafast X-ray science, and neutron scattering/imaging",
-      "url": "https://www.psi.ch/en/user-office"
+      "url": "https://www.psi.ch/en/research/large-research-facilities"
     },
     {
       "id": "isis-neutron-muon",
@@ -1459,7 +1459,7 @@
       "interface": "Peer-reviewed Discovery Science user proposals (~14 shot days per cycle)",
       "programmatic": false,
       "discoveries": "Planetary-core equations of state, supernova hydrodynamics, magnetized HED plasmas, and nuclear astrophysics at extreme pressures",
-      "url": "https://lasers.llnl.gov/for-users/discovery-science"
+      "url": "https://lmf.llnl.gov/science/discovery-science"
     },
     {
       "id": "sandia-z-znetus",
@@ -1867,7 +1867,7 @@
       "interface": "Free educator/student live remote desktop scheduling (catalog or mail-in samples)",
       "programmatic": false,
       "discoveries": "Real-time nanoscale surface topography, elemental EDS mapping, and live remote electron/atomic-force microscopy",
-      "url": "https://www.nano4me.org/remoteaccess"
+      "url": "https://www.nano4me.org/"
     },
     {
       "id": "excite2-europe",
@@ -2011,7 +2011,7 @@
       "interface": "KEK User Support System (KRS; biannual + continuous beginner/urgent calls)",
       "programmatic": false,
       "discoveries": "Electronic band-structure ARPES, time-resolved XAFS, and protein/materials crystallography",
-      "url": "https://www2.kek.jp/imss/pf/eng/user/"
+      "url": "https://www2.kek.jp/imss/pf/eng/"
     },
     {
       "id": "taiwan-photon-source",
