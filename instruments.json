@@ -2107,7 +2107,7 @@
       "interface": "24/7 NASA GCN Kafka/JSON Gold & Bronze alert streams + public catalogs",
       "programmatic": true,
       "discoveries": "Multi-messenger blazar/transient neutrino counterparts, galactic plane neutrino emission, and neutrino oscillations",
-      "url": "https://roc.icecube.wisc.edu/"
+      "url": "https://icecube.wisc.edu/science/data-releases/"
     },
     {
       "id": "km3net-opendata",

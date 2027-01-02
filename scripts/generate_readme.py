@@ -140,6 +140,14 @@ def render_readme(data: dict) -> str:
     lines.append("| **B** | **Lightweight Application / Academic** | Free for researchers, educators, students, or citizen scientists via a short project request, course enrollment, or institutional email. |")
     lines.append("| **C** | **Open-Science Proposal (User Facility)** | World-class national/international facilities where instrument time is **100% free** for non-proprietary, publishable research via peer-reviewed proposals (supporting remote operation, queue scheduling, or mail-in samples). |")
     lines.append("")
+    lines.append("## Responsible Use & Stewardship")
+    lines.append("")
+    lines.append(
+        "Many facilities listed here—especially Tier B and Tier C national user facilities—are publicly or philanthropically funded and expensive to operate. "
+        "Please respect their queues, quotas, and staff: **do not submit AI-generated proposal spam or automated help-desk requests.** "
+        "If you are a genuine researcher (including a beginner) interested in a Tier C facility, reach out to the beamline or instrument scientists and check their training workshops—staff are generally welcoming and happy to collaborate on well-motivated experiments."
+    )
+    lines.append("")
     lines.append("## Contents")
     lines.append("")
     for cat in categories:

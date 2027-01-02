@@ -20,6 +20,10 @@
 | **B** | **Lightweight Application / Academic** | Free for researchers, educators, students, or citizen scientists via a short project request, course enrollment, or institutional email. |
 | **C** | **Open-Science Proposal (User Facility)** | World-class national/international facilities where instrument time is **100% free** for non-proprietary, publishable research via peer-reviewed proposals (supporting remote operation, queue scheduling, or mail-in samples). |
 
+## Responsible Use & Stewardship
+
+Many facilities listed here—especially Tier B and Tier C national user facilities—are publicly or philanthropically funded and expensive to operate. Please respect their queues, quotas, and staff: **do not submit AI-generated proposal spam or automated help-desk requests.** If you are a genuine researcher (including a beginner) interested in a Tier C facility, reach out to the beamline or instrument scientists and check their training workshops—staff are generally welcoming and happy to collaborate on well-motivated experiments.
+
 ## Contents
 
 - [Radio & Optical Astronomy](#radio-optical-astronomy) (27)
@@ -68,7 +72,7 @@ Robotic and remotely steerable optical and radio telescopes supporting discoveri
 | [**NAOJ Subaru Telescope (8.2 m)**](https://subarutelescope.org/en/for_researchers/proposals/) | 8.2 m optical/NIR telescope (Hyper Suprime-Cam, Prime Focus Spectrograph) | **C** | ProMS biannual Open-Use queue/remote calls (dedicated international PI time) | Weak-lensing cosmology, massively multiplexed galaxy spectroscopy, exoplanet imaging, and rapid transients |
 | [**Gemini Observatory — Fast Turnaround (FT) Program**](https://www.gemini.edu/observing/phase-i/ft) | Twin 8.1 m optical/infrared queue-scheduled telescopes | **C** | Monthly peer-reviewed Phase I queue calls (3-month execution window) | Rapid optical/IR spectroscopy and imaging of transients, exoplanets, and time-domain phenomena in both hemispheres |
 | [**LIGO / Virgo / KAGRA — GWOSC & IGWN GraceDB Public Alerts**](https://gwosc.org/) | Laser-interferometer gravitational-wave detectors (calibrated strain & live O4 alerts) | **A** | GWOSC REST/Python API, GraceDB, & NASA GCN Kafka streams `API` | Compact binary black-hole/neutron-star mergers, multi-messenger follow-up, and strong-field tests of general relativity |
-| [**IceCube Neutrino Observatory (Real-Time Alerts & Open Data)**](https://roc.icecube.wisc.edu/) | Cubic-kilometer Antarctic ice-Cherenkov high-energy neutrino detector | **A** | 24/7 NASA GCN Kafka/JSON Gold & Bronze alert streams + public catalogs `API` | Multi-messenger blazar/transient neutrino counterparts, galactic plane neutrino emission, and neutrino oscillations |
+| [**IceCube Neutrino Observatory (Real-Time Alerts & Open Data)**](https://icecube.wisc.edu/science/data-releases/) | Cubic-kilometer Antarctic ice-Cherenkov high-energy neutrino detector | **A** | 24/7 NASA GCN Kafka/JSON Gold & Bronze alert streams + public catalogs `API` | Multi-messenger blazar/transient neutrino counterparts, galactic plane neutrino emission, and neutrino oscillations |
 | [**KM3NeT Open Data Center & ACME Transnational Access**](https://opendata.km3net.de/) | Deep-sea Cherenkov neutrino telescope & co-located abyssal acoustic/bioluminescence sensors | **A / C** | Open Data Center, Virtual Observatory (vo.km3net.de), & 2026 ACME external calls `API` | Ultra-high-energy cosmic neutrinos (up to ~220 PeV), neutrino mass ordering, and deep-sea bioluminescence/acoustics |
 
 ## Quantum Computing & Quantum Hardware (Real QPUs)
